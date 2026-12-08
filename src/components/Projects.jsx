@@ -8,9 +8,40 @@ import charchatImg from "../../assets/charchat.png";
 export default function Projects() {
   return (
     <>
-      <h1>my projects</h1>
+      <h1>my work</h1>
 
       <div className="projects-wrapper">
+        <div className="project">
+          <h2>grit medium digital marketing (present)</h2>
+          <div className="project-description">
+            <p>
+              As a freelance contractor with Grit Medium, I have grown from
+              creating custom client websites and managing Wordpress
+              installations to operating online stores and handling client
+              communications through HighLevel CRM. I created a wide-spanning
+              CRM learning centre that reduces Grit Medium's client onboarding
+              time and provides a space for easy-to-read documentation.
+            </p>
+          </div>
+        </div>
+        <div className="project">
+          <h2>clove fintech</h2>
+          <div className="project-description">
+            <p>
+              In early 2025, I had the wonderful opportunity to work at a
+              Calgary-based startup called Clove. As a junior backend developer,
+              I built and maintained over 30 endpoints that integrated VoPay and
+              Flinks to support bank payments, identity verification, and
+              authorization/authentication. In close partnership with the tech
+              lead, I translated business requirements into backend design and
+              collaborated with frontend developers to refine our system
+              integrations into something that any small business owner could
+              use. Within a week of onboarding into an unfamiliar codebase, I
+              understood its structure and was able to quickly create useful
+              endpoints that supported our business requirements.
+            </p>
+          </div>
+        </div>
         <div className="project">
           <h2>marble polishing experts</h2>
           <div className="project-description">
@@ -55,12 +86,12 @@ export default function Projects() {
                 CharChat
               </a>{" "}
               is like twitter, but better! No pesky ads, only cool people, and
-              built by moi. It is a Next.js application with a Pocketbase
-              backend that supports individual user profiles with avatars and up
-              to 512 character &quot;chats&quot; (character chats... charchat
-              :)) at a time. Pocketbase has really grown on me for its ease of
-              use, ability to self-host, and relatively small performance drain.
-              Feel free to create an account and see what&apos;s up!
+              built by me. It is a Next.js application with a Pocketbase backend
+              that supports individual user profiles with avatars and up to 512
+              character &quot;chats&quot; (character chats... charchat :)) at a
+              time. Pocketbase has really grown on me for its ease of use,
+              ability to self-host, and relatively small performance drain. Feel
+              free to create an account and see what&apos;s up!
             </p>
             <div className="project-image">
               <img src={charchatImg} alt="marble polishing experts home page" />
@@ -145,8 +176,8 @@ export default function Projects() {
               as well as structure and style components of the front-end, such
               as the photo gallery and about pages. Our site was successfully
               deployed ahead of the event, and it processed over $1000 in ticket
-              sales before and during the event. The scanner I created was
-              easy-to-use, and bartenders and bouncers loved it for how fast and
+              sales before and during the event. The scanner I created was easy
+              to use, and bartenders and bouncers loved it for how fast and
               accurate it was!
             </p>
             <div className="project-image">

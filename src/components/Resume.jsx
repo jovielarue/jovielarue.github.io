@@ -6,7 +6,7 @@ export default function Resume() {
       <div className="resume-header">
         <div className="resume-hero">
           <h1>Jovie LaRue</h1>
-          <p>joshua.larue@edu.sait.ca</p>
+          <p>jovielarue@hotmail.com</p>
         </div>
       </div>
       <main>
@@ -15,16 +15,15 @@ export default function Resume() {
             <h2>education</h2>
             <div className="resume-section-grouping">
               <h3>SAIT</h3>
-              <h4>sept. 2023 - present</h4>
+              <h4>sept. 2023 - june 2025</h4>
             </div>
             <p>
-              I am currently studying in the software development program at the
-              SAIT School for Advanced Digital Technology, standing at a 4.0
-              GPA.
+              I graduated from the software development program at the
+              SAIT School for Advanced Digital Technology with a 4.0 GPA.
             </p>
-            <p>My first and second year course material has covered:</p>
+            <p>My first and second year course material covered:</p>
             <ul>
-              <li>html, css, and javascript</li>
+              <li>html, css, javascript, and next.js</li>
               <li>python</li>
               <li>c#/.net</li>
               <li>java</li>
@@ -40,8 +39,10 @@ export default function Resume() {
             </h4>
             <div className="resume-section-grouping">
               <ul>
-                <li>Entry system for a local business written with Next.js</li>
+                <li>Freelance technical contractor with Grit Medium Digital Marketing</li>
+                <li>Backend web developer for Clove Fintech</li>
                 <li>Liquor counting/inventory system for Heritage Park</li>
+                <li>Entry system for a local business written with Next.js</li>
                 <li>
                   Managing client Wordpress installations and creating Wordpress
                   sites

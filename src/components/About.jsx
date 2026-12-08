@@ -11,8 +11,8 @@ export default function About() {
             computers since i was a small child, and that interest has not
             faded. As a 13 year old, I was discovering Debian Linux on the CHIP
             computer and Raspberry Pis. As I grew older, my love for Linux and
-            programming has steadily grown, and I'm now taking the Software
-            Development diploma at SAIT.
+            programming has steadily grown, and I took the Software Diploma
+            program at SAIT, graduating with a 4.0 GPA.{" "}
           </p>
         </div>
       </div>
